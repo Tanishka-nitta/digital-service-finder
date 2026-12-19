@@ -1,10 +1,10 @@
 :root {
-  --blue: #2055d6;
-  --blue-dark: #173d9b;
+  --blue: #dc2626;
+  --blue-dark: #991b1b;
   --ink: #172747;
   --muted: #52627c;
-  --line: #dce5f2;
-  --pale: #f4f7fc;
+  --line: #fecdd3;
+  --pale: #fff5f5;
   --white: #fff;
   --radius: 16px;
 }
@@ -133,4 +133,32 @@ dialog::backdrop { background: #13244588; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
+}
+/* Improved bold typography */
+body {
+  font-weight: 500;
+}
+
+h1, h2, h3 {
+  font-weight: 800;
+}
+
+.brand {
+  font-weight: 800;
+}
+
+.site-header nav a {
+  font-weight: 700;
+}
+
+.category-card strong {
+  font-weight: 750;
+}
+
+.card-title {
+  font-weight: 800;
+}
+
+button {
+  font-weight: 700;
 }
