@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1749c6">
+  <title>Services | Digital Service Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Digital Service Finder home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 8.5c4-1.4 7.5-.7 11 2.2 3.5-2.9 7-3.6 11-2.2v15c-4-1.4-7.5-.7-11 2.2-3.5-2.9-7-3.6-11-2.2z"/><path d="M16 11v14"/></svg></span>
+        <span>Digital Service <strong>Finder</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" aria-current="page" href="services.html">Services</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-intro"><div class="container"><div class="overline">RESOURCE DIRECTORY</div><h1>Digital Services</h1><p>Search and filter the complete directory of educational resources.</p></div></section>
+    <section class="services-section"><div class="container">
+      <form id="search-form" class="search-bar directory-search" role="search">
+        <label class="sr-only" for="search">Search services by name</label>
+        <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span>
+        <input id="search" type="search" placeholder="Search services, e.g. SWAYAM" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+      <div class="section-heading services-heading"><h2>All Services</h2><span id="result-count" class="result-count" aria-live="polite"></span></div>
+      <div id="filters" class="filters" aria-label="Filter services by category"></div>
+      <div id="service-grid" class="service-grid"></div>
+      <div id="empty-state" class="empty-state" hidden><h3>No matching services found</h3><p>Try another name or choose a different category.</p><button id="reset" type="button">Show all services</button></div>
+    </div></section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Digital Service Finder</strong><p>A student-friendly education resource directory.</p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="categories.html">Categories</a><a href="about.html">About</a></nav>
+      <p class="disclaimer">Services are independently operated. Always verify eligibility, dates and other information on the official websites.</p>
+    </div>
+  </footer>
+  <dialog id="details" aria-labelledby="detail-title">
+    <div class="dialog-inner">
+      <button class="close-dialog" type="button" aria-label="Close details">×</button>
+      <div id="detail-icon" class="icon-box"></div>
+      <div id="detail-category" class="detail-category"></div>
+      <h2 id="detail-title"></h2>
+      <p id="detail-description"></p>
+      <h3>Purpose</h3><p id="detail-purpose"></p>
+      <a id="detail-link" class="primary-link" target="_blank" rel="noopener noreferrer">Visit official website ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>
